@@ -1,8 +1,8 @@
 /**
  * Active font pairing. To switch, change the import below to another file in ./font-pairings/:
  *
- *   corporate -> IBM Plex Sans + Inter              (CAs, consultants, contractors, agencies)  [default]
- *   classic   -> Source Serif 4 + Source Sans 3     (lawyers, law firms, auditors, advisory)
+ *   corporate -> IBM Plex Sans + Inter              (manufacturers, B2B suppliers, IT, logistics)  [default]
+ *   classic   -> Source Serif 4 + Source Sans 3     (engineering/architecture consultants, heritage firms)
  *
  * Why an import and not a site.json value: next/font preloads every font a module imports.
  * Importing only the active pairing means only its two fonts are preloaded and downloaded,
