@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Corporate office",
+    "kind": "Head office and R&D",
+    "address": [
+      "7th Floor, Shivalik Corporate Park, S G Highway",
+      "Prahlad Nagar, Ahmedabad 380015",
+      "Gujarat, India"
+    ],
+    "phone": "+91 98765 43210",
+    "email": "export@example.com",
+    "hours": "Mon–Sat 9:30–18:00",
+    "geo": {
+      "lat": 23.012,
+      "lng": 72.5108
+    }
+  },
+  {
+    "name": "Plant 1",
+    "kind": "Manufacturing · Changodar",
+    "address": [
+      "Plot 12, GIDC Industrial Estate",
+      "Changodar, Ahmedabad 382213",
+      "Gujarat, India"
+    ],
+    "phone": "+91 98765 43211",
+    "email": "plant1@example.com",
+    "hours": "24×7 · visits by appointment",
+    "geo": {
+      "lat": 22.93,
+      "lng": 72.44
+    }
+  },
+  {
+    "name": "Plant 2",
+    "kind": "Manufacturing and warehouse · Baddi",
+    "address": [
+      "Village Bhatoli Kalan, Baddi–Nalagarh Road",
+      "Baddi, Solan 173205",
+      "Himachal Pradesh, India"
+    ],
+    "phone": "+91 98765 43212",
+    "email": "plant2@example.com",
+    "hours": "24×7 · visits by appointment",
+    "geo": {
+      "lat": 30.96,
+      "lng": 76.79
+    }
+  },
+  {
+    "name": "Export office",
+    "kind": "Logistics · Mumbai",
+    "address": [
+      "Office 504, Trade Centre, Andheri East",
+      "Mumbai 400069",
+      "Maharashtra, India"
+    ],
+    "phone": "+91 98765 43213",
+    "email": "logistics@example.com",
+    "hours": "Mon–Fri 10:00–18:30"
+  },
+  {
+    "name": "East Africa liaison",
+    "kind": "Regional office · Nairobi",
+    "address": [
+      "Westlands Business Park, Waiyaki Way",
+      "Nairobi, Kenya"
+    ],
+    "email": "africa@example.com",
+    "hours": "Mon–Fri 9:00–17:00 EAT"
+  }
+]

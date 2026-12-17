@@ -1,0 +1,563 @@
+[
+  {
+    "slug": "paracetamol-tablets",
+    "name": "Paracetamol Tablets IP 500 mg",
+    "category": "tablets",
+    "subtitle": "Paracetamol IP 500 mg",
+    "summary": "Fast-acting analgesic and antipyretic tablet, our highest-volume product for hospitals and tenders.",
+    "description": [
+      "Uncoated paracetamol tablets made on high-speed compression lines with in-process checks every 30 minutes.",
+      "Available in alu-PVC blisters or paper-alu strips, with tender and export artwork."
+    ],
+    "image": {
+      "src": "/images/products/paracetamol-tablets.webp",
+      "alt": "White paracetamol tablets on a blue surface",
+      "width": 960,
+      "height": 720
+    },
+    "specs": [
+      {
+        "label": "Composition",
+        "value": "Paracetamol IP 500 mg"
+      },
+      {
+        "label": "Dosage form",
+        "value": "Uncoated tablet"
+      },
+      {
+        "label": "Pharmacopoeia",
+        "value": "IP / BP / USP"
+      },
+      {
+        "label": "Shelf life",
+        "value": "36 months"
+      },
+      {
+        "label": "Storage",
+        "value": "Below 30°C, protected from moisture"
+      },
+      {
+        "label": "Batch size",
+        "value": "15 lakh tablets"
+      }
+    ],
+    "applications": [
+      "Fever",
+      "Mild to moderate pain",
+      "Headache and body ache"
+    ],
+    "packaging": [
+      "10 × 10 blister",
+      "10 × 10 strip",
+      "1000-tablet HDPE jar"
+    ],
+    "highlights": [
+      "Dissolution above 90% in 30 minutes",
+      "CTD dossier available",
+      "WHO PQ-style stability data"
+    ],
+    "price": "From ₹9 per strip of 10",
+    "moq": "50,000 strips",
+    "brochure": {
+      "title": "Paracetamol Tablets IP 500 mg: product data sheet",
+      "file": "/downloads/paracetamol-tablets.pdf",
+      "size": "1 KB",
+      "pages": 1
+    },
+    "industries": [
+      "government-tenders",
+      "hospitals",
+      "distributors"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "pantoprazole-tablets",
+    "name": "Pantoprazole Gastro-resistant Tablets 40 mg",
+    "category": "tablets",
+    "subtitle": "Pantoprazole sodium IP eq. to pantoprazole 40 mg",
+    "summary": "Enteric-coated proton pump inhibitor for acid-related disorders, with consistent coating quality.",
+    "description": [
+      "Enteric-coated in automatic coaters with acid-resistance tested on every batch.",
+      "Popular in private-label and export portfolios."
+    ],
+    "image": {
+      "src": "/images/products/pantoprazole-tablets.webp",
+      "alt": "Assorted tablets and capsules in blister packs",
+      "width": 960,
+      "height": 720
+    },
+    "specs": [
+      {
+        "label": "Composition",
+        "value": "Pantoprazole 40 mg"
+      },
+      {
+        "label": "Dosage form",
+        "value": "Gastro-resistant tablet"
+      },
+      {
+        "label": "Pharmacopoeia",
+        "value": "IP / USP"
+      },
+      {
+        "label": "Shelf life",
+        "value": "24 months"
+      },
+      {
+        "label": "Storage",
+        "value": "Below 25°C"
+      },
+      {
+        "label": "Batch size",
+        "value": "10 lakh tablets"
+      }
+    ],
+    "applications": [
+      "Gastro-oesophageal reflux",
+      "Peptic ulcer",
+      "Zollinger-Ellison syndrome"
+    ],
+    "packaging": [
+      "10 × 10 alu-alu blister",
+      "3 × 10 carton"
+    ],
+    "highlights": [
+      "Acid-resistance stage tested per batch",
+      "Alu-alu packs for Zone IVb",
+      "Private-label artwork in 7 days"
+    ],
+    "price": "From ₹18 per strip of 10",
+    "moq": "30,000 strips",
+    "brochure": {
+      "title": "Pantoprazole Gastro-resistant Tablets 40 mg: product data sheet",
+      "file": "/downloads/pantoprazole-tablets.pdf",
+      "size": "1 KB",
+      "pages": 1
+    },
+    "industries": [
+      "private-label",
+      "distributors",
+      "pharmacy-chains"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "amoxicillin-capsules",
+    "name": "Amoxicillin Capsules IP 500 mg",
+    "category": "capsules",
+    "subtitle": "Amoxicillin trihydrate eq. to amoxicillin 500 mg",
+    "summary": "Broad-spectrum penicillin antibiotic made in a dedicated beta-lactam block.",
+    "description": [
+      "Made in a segregated beta-lactam facility with its own air handling, as required by WHO-GMP.",
+      "Supplied to tenders and distributors in Africa and South-East Asia."
+    ],
+    "image": {
+      "src": "/images/products/amoxicillin-capsules.webp",
+      "alt": "Blue and white capsules on a white surface",
+      "width": 960,
+      "height": 720
+    },
+    "specs": [
+      {
+        "label": "Composition",
+        "value": "Amoxicillin 500 mg"
+      },
+      {
+        "label": "Dosage form",
+        "value": "Hard gelatin capsule, size 0"
+      },
+      {
+        "label": "Pharmacopoeia",
+        "value": "IP / BP / USP"
+      },
+      {
+        "label": "Shelf life",
+        "value": "36 months"
+      },
+      {
+        "label": "Storage",
+        "value": "Below 30°C"
+      },
+      {
+        "label": "Facility",
+        "value": "Dedicated beta-lactam block"
+      }
+    ],
+    "applications": [
+      "Respiratory tract infections",
+      "Urinary tract infections",
+      "Skin and soft tissue infections"
+    ],
+    "packaging": [
+      "10 × 10 blister",
+      "Bulk pack of 500 capsules"
+    ],
+    "highlights": [
+      "Segregated beta-lactam production",
+      "CTD and ACTD dossiers",
+      "WHO-GMP COPP available"
+    ],
+    "price": "From ₹42 per strip of 10",
+    "moq": "20,000 strips",
+    "brochure": {
+      "title": "Amoxicillin Capsules IP 500 mg: product data sheet",
+      "file": "/downloads/amoxicillin-capsules.pdf",
+      "size": "1 KB",
+      "pages": 1
+    },
+    "industries": [
+      "government-tenders",
+      "ngos",
+      "distributors"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "omeprazole-capsules",
+    "name": "Omeprazole Delayed-release Capsules 20 mg",
+    "category": "capsules",
+    "subtitle": "Omeprazole IP 20 mg enteric-coated pellets",
+    "summary": "Delayed-release capsules filled with in-house enteric-coated pellets.",
+    "description": [
+      "Pellets are coated in-house in a fluid-bed processor and filled on automatic capsule fillers.",
+      "Two-tone capsule colours available for private label."
+    ],
+    "image": {
+      "src": "/images/products/omeprazole-capsules.webp",
+      "alt": "Pink and white capsules on a white surface",
+      "width": 960,
+      "height": 720
+    },
+    "specs": [
+      {
+        "label": "Composition",
+        "value": "Omeprazole 20 mg"
+      },
+      {
+        "label": "Dosage form",
+        "value": "Delayed-release capsule"
+      },
+      {
+        "label": "Pharmacopoeia",
+        "value": "IP / USP"
+      },
+      {
+        "label": "Shelf life",
+        "value": "24 months"
+      },
+      {
+        "label": "Storage",
+        "value": "Below 25°C, dry place"
+      },
+      {
+        "label": "Pellet source",
+        "value": "In-house"
+      }
+    ],
+    "applications": [
+      "Acid reflux",
+      "Duodenal and gastric ulcers"
+    ],
+    "packaging": [
+      "10 × 10 alu-alu blister",
+      "HDPE bottle of 30"
+    ],
+    "highlights": [
+      "In-house pellets for steady supply",
+      "Custom capsule colours",
+      "Low moisture alu-alu packs"
+    ],
+    "price": "From ₹16 per strip of 10",
+    "moq": "30,000 strips",
+    "brochure": {
+      "title": "Omeprazole Delayed-release Capsules 20 mg: product data sheet",
+      "file": "/downloads/omeprazole-capsules.pdf",
+      "size": "1 KB",
+      "pages": 1
+    },
+    "industries": [
+      "private-label",
+      "pharmacy-chains"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "cough-syrup",
+    "name": "Dextromethorphan Cough Syrup 100 ml",
+    "category": "oral-liquids",
+    "subtitle": "Dextromethorphan HBr 10 mg + chlorpheniramine 2 mg per 5 ml",
+    "summary": "Sugar-based cough syrup in PET bottles with measuring cup, for retail and export markets.",
+    "description": [
+      "Manufactured in a closed liquid-oral system with CIP cleaning and inline filtration.",
+      "Every batch is tested for diethylene glycol and ethylene glycol before release."
+    ],
+    "image": {
+      "src": "/images/products/cough-syrup.webp",
+      "alt": "Medicine syrup bottles on a table",
+      "width": 960,
+      "height": 720
+    },
+    "specs": [
+      {
+        "label": "Composition",
+        "value": "Dextromethorphan HBr 10 mg + chlorpheniramine maleate 2 mg / 5 ml"
+      },
+      {
+        "label": "Dosage form",
+        "value": "Oral syrup"
+      },
+      {
+        "label": "Fill volume",
+        "value": "100 ml"
+      },
+      {
+        "label": "Shelf life",
+        "value": "24 months"
+      },
+      {
+        "label": "Storage",
+        "value": "Below 30°C"
+      },
+      {
+        "label": "Testing",
+        "value": "DEG / EG tested every batch"
+      }
+    ],
+    "applications": [
+      "Dry cough",
+      "Allergic cough"
+    ],
+    "packaging": [
+      "100 ml amber PET bottle",
+      "60 ml PET bottle"
+    ],
+    "highlights": [
+      "DEG / EG tested on every batch",
+      "Tamper-evident ROPP caps",
+      "Flavour options for export"
+    ],
+    "price": "From ₹32 per 100 ml bottle",
+    "moq": "10,000 bottles",
+    "brochure": {
+      "title": "Dextromethorphan Cough Syrup 100 ml: product data sheet",
+      "file": "/downloads/cough-syrup.pdf",
+      "size": "1 KB",
+      "pages": 1
+    },
+    "industries": [
+      "distributors",
+      "pharmacy-chains"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "ceftriaxone-injection",
+    "name": "Ceftriaxone for Injection IP 1 g",
+    "category": "injectables",
+    "subtitle": "Ceftriaxone sodium sterile eq. to ceftriaxone 1 g",
+    "summary": "Sterile dry powder injection with water for injection, filled under Grade A conditions.",
+    "description": [
+      "Powder filled in our sterile block under Grade A laminar flow with continuous particle monitoring.",
+      "Supplied with or without water-for-injection ampoules."
+    ],
+    "image": {
+      "src": "/images/products/ceftriaxone-injection.webp",
+      "alt": "Glass injection vials held in gloved hands",
+      "width": 960,
+      "height": 720
+    },
+    "specs": [
+      {
+        "label": "Composition",
+        "value": "Ceftriaxone 1 g"
+      },
+      {
+        "label": "Dosage form",
+        "value": "Sterile powder for injection"
+      },
+      {
+        "label": "Pack",
+        "value": "Vial + 10 ml WFI"
+      },
+      {
+        "label": "Shelf life",
+        "value": "24 months"
+      },
+      {
+        "label": "Storage",
+        "value": "Below 25°C, protected from light"
+      },
+      {
+        "label": "Sterility assurance",
+        "value": "Media fill validated"
+      }
+    ],
+    "applications": [
+      "Severe bacterial infections",
+      "Surgical prophylaxis",
+      "Meningitis"
+    ],
+    "packaging": [
+      "Single vial with WFI",
+      "Tray of 25 vials"
+    ],
+    "highlights": [
+      "Grade A filling with EM monitoring",
+      "Media fills twice a year",
+      "Hospital tender experience"
+    ],
+    "price": "From ₹38 per vial",
+    "moq": "25,000 vials",
+    "brochure": {
+      "title": "Ceftriaxone for Injection IP 1 g: product data sheet",
+      "file": "/downloads/ceftriaxone-injection.pdf",
+      "size": "1 KB",
+      "pages": 1
+    },
+    "industries": [
+      "hospitals",
+      "government-tenders"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "ondansetron-injection",
+    "name": "Ondansetron Injection 2 mg/ml",
+    "category": "injectables",
+    "subtitle": "Ondansetron hydrochloride eq. to ondansetron 2 mg/ml",
+    "summary": "Antiemetic liquid injection in 2 ml and 4 ml ampoules, terminally sterilised.",
+    "description": [
+      "Filled and sealed on an automatic ampoule line, then terminally sterilised and 100% visually inspected.",
+      "Used in hospitals for post-operative and chemotherapy-induced nausea."
+    ],
+    "image": {
+      "src": "/images/products/ondansetron-injection.webp",
+      "alt": "Medicine vials arranged on a blue background",
+      "width": 960,
+      "height": 720
+    },
+    "specs": [
+      {
+        "label": "Composition",
+        "value": "Ondansetron 2 mg/ml"
+      },
+      {
+        "label": "Dosage form",
+        "value": "Solution for injection"
+      },
+      {
+        "label": "Fill volume",
+        "value": "2 ml / 4 ml"
+      },
+      {
+        "label": "Shelf life",
+        "value": "36 months"
+      },
+      {
+        "label": "Storage",
+        "value": "Below 30°C"
+      },
+      {
+        "label": "Inspection",
+        "value": "100% visual inspection"
+      }
+    ],
+    "applications": [
+      "Post-operative nausea",
+      "Chemotherapy-induced nausea and vomiting"
+    ],
+    "packaging": [
+      "5 × 2 ml ampoules",
+      "Tray of 50 ampoules"
+    ],
+    "highlights": [
+      "Terminally sterilised",
+      "Break-ring ampoules",
+      "Hospital-friendly tray packs"
+    ],
+    "price": "From ₹6 per ampoule",
+    "moq": "50,000 ampoules",
+    "brochure": {
+      "title": "Ondansetron Injection 2 mg/ml: product data sheet",
+      "file": "/downloads/ondansetron-injection.pdf",
+      "size": "1 KB",
+      "pages": 1
+    },
+    "industries": [
+      "hospitals",
+      "government-tenders"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "diclofenac-gel",
+    "name": "Diclofenac Diethylamine Gel 1.16% 30 g",
+    "category": "topicals",
+    "subtitle": "Diclofenac diethylamine 1.16% w/w",
+    "summary": "Non-greasy anti-inflammatory gel in lami tubes for pain and sprains.",
+    "description": [
+      "Made in a dedicated topical block with planetary mixers and automatic tube filling.",
+      "Available with menthol and methyl salicylate variants."
+    ],
+    "image": {
+      "src": "/images/products/diclofenac-gel.webp",
+      "alt": "White and orange gel tube on a table",
+      "width": 960,
+      "height": 720
+    },
+    "specs": [
+      {
+        "label": "Composition",
+        "value": "Diclofenac diethylamine 1.16% w/w"
+      },
+      {
+        "label": "Dosage form",
+        "value": "Gel"
+      },
+      {
+        "label": "Pack",
+        "value": "30 g lami tube"
+      },
+      {
+        "label": "Shelf life",
+        "value": "24 months"
+      },
+      {
+        "label": "Storage",
+        "value": "Below 30°C"
+      },
+      {
+        "label": "Variants",
+        "value": "Plain, with menthol"
+      }
+    ],
+    "applications": [
+      "Muscle and joint pain",
+      "Sprains and strains"
+    ],
+    "packaging": [
+      "30 g lami tube",
+      "50 g lami tube"
+    ],
+    "highlights": [
+      "Non-greasy base",
+      "Private-label tubes and cartons",
+      "Fast artwork approval"
+    ],
+    "price": "From ₹24 per 30 g tube",
+    "moq": "20,000 tubes",
+    "brochure": {
+      "title": "Diclofenac Diethylamine Gel 1.16% 30 g: product data sheet",
+      "file": "/downloads/diclofenac-gel.pdf",
+      "size": "1 KB",
+      "pages": 1
+    },
+    "industries": [
+      "private-label",
+      "pharmacy-chains",
+      "distributors"
+    ],
+    "featured": false
+  }
+]

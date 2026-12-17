@@ -1,59 +1,187 @@
 [
   {
-    "slug": "consultation",
-    "title": "Consultation",
-    "summary": "A one-to-one session to understand your needs and recommend the right next step.",
+    "slug": "income-tax-returns",
+    "title": "Income tax returns",
+    "summary": "ITR filing for salaried people, professionals, traders and NRIs, with every deduction claimed and a partner review before you sign.",
     "description": [
-      "Every engagement starts with a clear conversation. We listen, ask the right questions and explain your options in plain language.",
-      "You leave with a written summary and a transparent quote, with no obligation to continue."
+      "We prepare and file your income tax return from Form 16, AIS/TIS, bank statements and capital gains reports, and compare the old and new regimes so you pay the lower tax.",
+      "For business and professional income we prepare the profit and loss account and balance sheet, and advise on advance tax so there is no interest at year end. After filing we track the refund and answer any notice from the department."
     ],
-    "icon": "message",
-    "features": ["30–45 minute session", "Written summary", "Transparent quote"],
-    "price": "From ₹499",
-    "featured": true
+    "icon": "file-text",
+    "features": [
+      "Old vs new regime comparison",
+      "AIS / Form 26AS reconciliation",
+      "Capital gains on shares, property and mutual funds",
+      "Advance tax planning",
+      "Refund follow-up and notice replies"
+    ],
+    "price": "From ₹1,499 per return",
+    "featured": true,
+    "seo": {
+      "title": "Income tax return filing in Ahmedabad",
+      "description": "ITR filing in Ahmedabad by chartered accountants: salaried, business, capital gains and NRI returns. Fixed fees from ₹1,499, partner-reviewed."
+    }
   },
   {
-    "slug": "standard-service",
-    "title": "Standard service",
-    "summary": "Our most popular service, delivered by trained staff with quality checks at every step.",
+    "slug": "gst-returns",
+    "title": "GST registration and returns",
+    "summary": "New GST registration, monthly or quarterly GSTR-1 and GSTR-3B, annual returns and input tax credit reconciliation.",
     "description": [
-      "Our standard service covers everything most customers need, delivered on schedule by a trained team.",
-      "We follow a simple checklist and share an update when the job is done."
+      "We register your business under GST, set up an invoice format that meets the rules and file GSTR-1 and GSTR-3B on time every period.",
+      "Each month we reconcile your purchase register with GSTR-2B so you claim every rupee of input tax credit you are entitled to, and nothing you are not. We also file GSTR-9 annual returns and reply to GST notices."
     ],
-    "icon": "wrench",
+    "icon": "receipt",
     "image": {
-      "src": "/images/placeholder-service.webp",
-      "alt": "Team member at work",
+      "src": "/images/case-gst-after.webp",
+      "alt": "Laptop showing a finance dashboard next to printed reports on a desk",
       "width": 1200,
-      "height": 800
+      "height": 900
     },
-    "features": ["Trained, verified staff", "Quality checklist", "Completion report"],
-    "price": "From ₹1,499",
-    "featured": true
+    "features": [
+      "GST registration and amendments",
+      "GSTR-1 and GSTR-3B filing",
+      "GSTR-2B input credit reconciliation",
+      "GSTR-9 / 9C annual return",
+      "Notice replies and LUT for exporters"
+    ],
+    "price": "From ₹1,499 per month",
+    "featured": true,
+    "seo": {
+      "title": "GST registration and return filing in Ahmedabad",
+      "description": "GST registration, GSTR-1, GSTR-3B and annual returns in Ahmedabad. Monthly ITC reconciliation, fixed fees from ₹1,499 per month."
+    }
   },
   {
-    "slug": "premium-care",
-    "title": "Premium care",
-    "summary": "Priority scheduling and extended support for customers who want the very best.",
+    "slug": "company-registration",
+    "title": "Company and LLP registration",
+    "summary": "Private limited company, LLP, OPC or partnership registration with PAN, TAN, GST and a bank-ready document kit.",
     "description": [
-      "Premium care adds priority time slots, a dedicated coordinator and extended follow-up support.",
-      "Ideal for busy households and businesses that cannot afford delays."
+      "We help you choose the right structure for your plans and tax position, then handle name approval, incorporation, PAN and TAN, and the first board resolutions.",
+      "After incorporation we set up GST, a current account document kit, the statutory registers and a compliance calendar for the first year: auditor appointment, commencement of business and annual filings."
     ],
-    "icon": "sparkles",
-    "features": ["Priority scheduling", "Dedicated coordinator", "Extended follow-up"],
-    "price": "From ₹2,999",
-    "featured": true
+    "icon": "building",
+    "image": {
+      "src": "/images/case-incorporation-after.webp",
+      "alt": "A furnished modern office with desks, computers and a plant",
+      "width": 1200,
+      "height": 900
+    },
+    "features": [
+      "Structure advice: Pvt Ltd, LLP, OPC or firm",
+      "Name approval and incorporation",
+      "PAN, TAN and GST registration",
+      "Digital signatures for directors",
+      "First-year compliance calendar"
+    ],
+    "price": "From ₹7,999 plus government fees",
+    "featured": true,
+    "seo": {
+      "title": "Company registration in Ahmedabad",
+      "description": "Private limited company, LLP and OPC registration in Ahmedabad by chartered accountants. Fixed fees from ₹7,999, PAN, TAN and GST included."
+    }
   },
   {
-    "slug": "annual-plan",
-    "title": "Annual plan",
-    "summary": "Regular scheduled visits all year round at a discounted package price.",
+    "slug": "accounting-bookkeeping",
+    "title": "Accounting and bookkeeping",
+    "summary": "Monthly books in Tally or Zoho, bank reconciliation, payables and receivables, and a simple MIS report every month.",
     "description": [
-      "Set it and forget it. We schedule regular visits through the year and remind you before each one.",
-      "Annual plans include discounted pricing and priority support."
+      "Our accounts team keeps your books every month from bank statements, sales and purchase invoices and expense bills, in Tally Prime, Zoho Books or the software you already use.",
+      "You get a monthly MIS pack with profit, cash position, receivables ageing and GST liability, and year-end books that are ready for audit without a last-minute scramble."
     ],
-    "icon": "calendar",
-    "features": ["Scheduled visits", "Reminders before each visit", "Package discount"],
-    "featured": false
+    "icon": "book-open",
+    "image": {
+      "src": "/images/case-books-after.webp",
+      "alt": "Neatly labelled blue office binders standing in a row on a shelf",
+      "width": 1200,
+      "height": 900
+    },
+    "features": [
+      "Monthly bookkeeping in Tally or Zoho",
+      "Bank and credit card reconciliation",
+      "Receivables and payables tracking",
+      "Monthly MIS report",
+      "Year-end finalisation"
+    ],
+    "price": "From ₹3,999 per month",
+    "featured": true,
+    "seo": {
+      "title": "Accounting and bookkeeping services in Ahmedabad",
+      "description": "Outsourced bookkeeping in Tally and Zoho for Ahmedabad businesses, with monthly MIS reports. Fixed fees from ₹3,999 per month."
+    }
+  },
+  {
+    "slug": "audit-assurance",
+    "title": "Audit and assurance",
+    "summary": "Statutory audits of companies, tax audits under section 44AB, internal audits and stock audits for banks.",
+    "description": [
+      "We plan each audit around your business, agree a document list in advance and finish fieldwork with as little disruption as possible.",
+      "Our reports are reviewed by a second partner before signing. Alongside the report you get a management letter with practical fixes for any control gaps we found."
+    ],
+    "icon": "clipboard-check",
+    "features": [
+      "Statutory audit under the Companies Act",
+      "Tax audit (Form 3CD)",
+      "Internal and process audits",
+      "Stock and receivables audits for banks",
+      "Management letter with fixes"
+    ],
+    "price": "From ₹24,999 per audit",
+    "featured": true,
+    "seo": {
+      "title": "Statutory and tax audit in Ahmedabad",
+      "description": "Statutory, tax, internal and stock audits in Ahmedabad by a peer-reviewed CA firm. Planned, partner-signed, fees from ₹24,999."
+    }
+  },
+  {
+    "slug": "tds-payroll",
+    "title": "TDS and payroll compliance",
+    "summary": "Monthly payroll, salary TDS, quarterly TDS returns, Form 16 and PF / ESI filings for teams of any size.",
+    "description": [
+      "We run payroll each month, compute TDS on salaries and on payments to vendors, and deposit and file it on time so you never pay late fees.",
+      "Each quarter we file TDS returns, issue Form 16 and 16A, and handle PF, ESI and professional tax registrations and returns."
+    ],
+    "icon": "users",
+    "image": {
+      "src": "/images/case-finance-setup-after.webp",
+      "alt": "A large open-plan office with rows of desks, sofas and big windows",
+      "width": 1200,
+      "height": 900
+    },
+    "features": [
+      "Monthly payroll and payslips",
+      "TDS on salary and vendor payments",
+      "Quarterly TDS returns (24Q, 26Q)",
+      "Form 16 and 16A",
+      "PF, ESI and professional tax"
+    ],
+    "price": "From ₹1,999 per quarter",
+    "featured": true,
+    "seo": {
+      "title": "TDS return filing and payroll in Ahmedabad",
+      "description": "Payroll, TDS returns, Form 16, PF and ESI compliance in Ahmedabad. Fixed fees from ₹1,999 per quarter."
+    }
+  },
+  {
+    "slug": "startup-advisory",
+    "title": "Startup and business advisory",
+    "summary": "Business plans, projections, valuation reports, Startup India recognition and virtual CFO support for growing companies.",
+    "description": [
+      "For founders we prepare financial models and projections that investors and banks can rely on, and registered valuation reports for fundraising and ESOPs.",
+      "Our virtual CFO service gives you a partner at your monthly review: cash planning, pricing, budgets and board packs, without the cost of a full-time CFO."
+    ],
+    "icon": "rocket",
+    "features": [
+      "Financial projections and business plans",
+      "Valuation reports",
+      "Startup India and DPIIT recognition",
+      "Virtual CFO and board packs",
+      "Bank loan and CMA reports"
+    ],
+    "price": "From ₹9,999 per engagement",
+    "featured": false,
+    "seo": {
+      "title": "Startup advisory and virtual CFO in Ahmedabad",
+      "description": "Financial projections, valuations, Startup India recognition and virtual CFO services for Ahmedabad startups. From ₹9,999."
+    }
   }
 ]

@@ -1,6 +1,34 @@
 [
-  { "value": "10+", "label": "Years of experience", "sample": true },
-  { "value": "2,500+", "label": "Happy customers", "sample": true },
-  { "value": "4.8/5", "label": "Average rating", "sample": true },
-  { "value": "7 days", "label": "Booking window", "sample": true }
+  {
+    "value": 28,
+    "suffix": "+",
+    "label": "Years of manufacturing",
+    "detail": "Since 1998",
+    "icon": "calendar",
+    "sample": true
+  },
+  {
+    "value": 300,
+    "suffix": "+",
+    "label": "Formulations",
+    "detail": "Across five dosage forms",
+    "icon": "pill",
+    "sample": true
+  },
+  {
+    "value": 32,
+    "label": "Export countries",
+    "detail": "Africa, Asia, CIS, LatAm",
+    "icon": "globe",
+    "sample": true
+  },
+  {
+    "value": 2.4,
+    "decimals": 1,
+    "suffix": " bn",
+    "label": "Units a year",
+    "detail": "Tablets, capsules and vials",
+    "icon": "factory",
+    "sample": true
+  }
 ]

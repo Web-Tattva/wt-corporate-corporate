@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Company profile",
+    "description": "Plants, portfolio, certifications and export markets in one document.",
+    "file": "/downloads/company-profile.pdf",
+    "size": "1 KB",
+    "pages": 1,
+    "icon": "book-open"
+  },
+  {
+    "title": "Product list",
+    "description": "Full list of 300+ formulations with strengths and pack sizes.",
+    "file": "/downloads/product-list.pdf",
+    "size": "1 KB",
+    "pages": 1,
+    "icon": "clipboard-list"
+  },
+  {
+    "title": "Quality policy",
+    "description": "Signed quality policy and quality objectives for vendor files.",
+    "file": "/downloads/quality-policy.pdf",
+    "size": "1 KB",
+    "pages": 1,
+    "icon": "shield-check"
+  }
+]

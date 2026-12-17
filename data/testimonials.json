@@ -1,5 +1,36 @@
 [
-  { "name": "Priya S.", "location": "Kothrud", "quote": "On time, polite and the price was exactly what they quoted. Highly recommended.", "rating": 5, "sample": true },
-  { "name": "Amit K.", "location": "Baner", "quote": "Booked on WhatsApp in the morning and the job was done the same afternoon.", "rating": 5, "sample": true },
-  { "name": "Sneha R.", "location": "Viman Nagar", "quote": "Clear explanations and great follow-up. We have signed up for the annual plan.", "rating": 4, "sample": true }
+  {
+    "name": "James Mwangi",
+    "role": "Procurement Head",
+    "company": "Pharma distributor, Kenya",
+    "quote": "Their dossiers were complete the first time, and our registrations went through without queries. Eight years on, deliveries are still on schedule.",
+    "rating": 5,
+    "sample": true
+  },
+  {
+    "name": "Dr. Anita Kulkarni",
+    "role": "Pharmacy Director",
+    "company": "Hospital chain, India",
+    "quote": "Injectable supplies arrive with batch COAs every time. When we had an urgent requirement during the monsoon, their team dispatched within a week.",
+    "rating": 5,
+    "product": "ceftriaxone-injection",
+    "sample": true
+  },
+  {
+    "name": "Nguyen Thi Lan",
+    "role": "Managing Director",
+    "company": "Importer, Vietnam",
+    "quote": "Clear quotations, quick samples and patient support through the registration process. A dependable manufacturing partner.",
+    "rating": 5,
+    "sample": true
+  },
+  {
+    "name": "Rohit Malhotra",
+    "role": "Founder",
+    "company": "Private-label brand, India",
+    "quote": "We launched six products in one quarter with low minimum orders. Artwork approvals took days, not weeks.",
+    "rating": 4,
+    "product": "pantoprazole-tablets",
+    "sample": true
+  }
 ]

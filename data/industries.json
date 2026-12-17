@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "distributors",
+    "name": "Importers and distributors",
+    "icon": "truck",
+    "summary": "Registered products, dossiers and export documentation for importers in Africa, Asia, CIS and Latin America.",
+    "offerings": [
+      "CTD / ACTD dossiers and samples",
+      "COPP, free-sale and GMP certificates",
+      "FOB / CIF quotations"
+    ]
+  },
+  {
+    "slug": "government-tenders",
+    "name": "Government tenders",
+    "icon": "landmark",
+    "summary": "High-volume essential medicines for state medical corporations and international tenders.",
+    "offerings": [
+      "Tender-compliant artwork and packs",
+      "Large batch capacity",
+      "Bid documents in 48 hours"
+    ]
+  },
+  {
+    "slug": "hospitals",
+    "name": "Hospitals and chains",
+    "icon": "hospital",
+    "summary": "Injectables and critical-care products for private hospital chains with scheduled deliveries.",
+    "offerings": [
+      "Sterile injectables",
+      "Rate contracts",
+      "Batch-wise COAs with every delivery"
+    ]
+  },
+  {
+    "slug": "private-label",
+    "name": "Private label and brand owners",
+    "icon": "badge-check",
+    "summary": "Third-party and contract manufacturing for marketing companies who own the brand.",
+    "offerings": [
+      "Third-party manufacturing",
+      "Artwork and pack development",
+      "Low minimum order for launches"
+    ]
+  },
+  {
+    "slug": "pharmacy-chains",
+    "name": "Pharmacy chains",
+    "icon": "store",
+    "summary": "Store-brand generics for retail pharmacy chains in India and the Gulf.",
+    "offerings": [
+      "Store-brand packs",
+      "Steady monthly supply",
+      "Shelf-ready cartons"
+    ]
+  },
+  {
+    "slug": "ngos",
+    "name": "NGOs and aid agencies",
+    "icon": "hand-heart",
+    "summary": "Essential medicines for humanitarian programmes, packed for hot and humid climates.",
+    "offerings": [
+      "Zone IVb stability",
+      "Kit packing",
+      "Fast dispatch for emergencies"
+    ]
+  }
+]

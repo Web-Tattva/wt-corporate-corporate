@@ -1,0 +1,32 @@
+[
+  {
+    "icon": "file-search",
+    "title": "Vendor qualification",
+    "description": "Raw-material suppliers are audited and approved before their first lot."
+  },
+  {
+    "icon": "flask-conical",
+    "title": "Incoming testing",
+    "description": "Every API, excipient and pack material is sampled and tested in QC."
+  },
+  {
+    "icon": "factory",
+    "title": "In-process controls",
+    "description": "Weight, hardness, fill volume and more checked at set intervals on the line."
+  },
+  {
+    "icon": "microscope",
+    "title": "Finished product testing",
+    "description": "Assay, dissolution, impurities and microbiology on every batch."
+  },
+  {
+    "icon": "clipboard-check",
+    "title": "QA batch release",
+    "description": "QA reviews the full batch record before a batch can be dispatched."
+  },
+  {
+    "icon": "chart-line",
+    "title": "Stability and market feedback",
+    "description": "Ongoing stability studies and complaint trending close the loop."
+  }
+]

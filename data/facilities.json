@@ -1,0 +1,183 @@
+[
+  {
+    "slug": "osd-block",
+    "name": "Oral solid dosage block",
+    "location": "Plant 1 · Changodar, Ahmedabad",
+    "summary": "Tablets and capsules on fully automatic granulation, compression, coating and blister lines.",
+    "image": {
+      "src": "/images/facilities/osd-block.webp",
+      "alt": "Workers in protective gear packing tablets on a production line",
+      "width": 1200,
+      "height": 800
+    },
+    "specs": [
+      {
+        "label": "Area",
+        "value": "48,000 sq ft"
+      },
+      {
+        "label": "Capacity",
+        "value": "1,800 million tablets / year"
+      },
+      {
+        "label": "Lines",
+        "value": "6 compression, 4 blister"
+      }
+    ],
+    "equipment": [
+      "Rapid mixer granulators and fluid-bed dryers",
+      "High-speed double-rotary compression",
+      "Auto coaters",
+      "Alu-alu and alu-PVC blister lines"
+    ],
+    "certifiedBy": [
+      "WHO-GMP",
+      "ISO 9001:2015"
+    ],
+    "sample": true
+  },
+  {
+    "slug": "sterile-block",
+    "name": "Sterile injectables block",
+    "location": "Plant 1 · Changodar, Ahmedabad",
+    "summary": "Dry powder vials and liquid ampoules filled under Grade A conditions with continuous monitoring.",
+    "image": {
+      "src": "/images/facilities/sterile-block.webp",
+      "alt": "Ampoule filling and sealing machine on a sterile line",
+      "width": 1200,
+      "height": 800
+    },
+    "specs": [
+      {
+        "label": "Area",
+        "value": "22,000 sq ft"
+      },
+      {
+        "label": "Capacity",
+        "value": "60 million vials and ampoules / year"
+      },
+      {
+        "label": "Cleanrooms",
+        "value": "Grade A/B/C/D"
+      }
+    ],
+    "equipment": [
+      "Automatic vial washing and depyrogenation tunnel",
+      "Powder filling under RLAF",
+      "Ampoule fill-seal line",
+      "Terminal sterilisation autoclave"
+    ],
+    "certifiedBy": [
+      "WHO-GMP"
+    ],
+    "sample": true
+  },
+  {
+    "slug": "qc-lab",
+    "name": "Quality control laboratory",
+    "location": "Plant 1 · Changodar, Ahmedabad",
+    "summary": "Chemical, instrumental and microbiology labs that test every raw material, pack and finished batch.",
+    "image": {
+      "src": "/images/facilities/qc-lab.webp",
+      "alt": "Analyst in a lab coat working at a pharmaceutical testing laboratory",
+      "width": 1200,
+      "height": 800
+    },
+    "specs": [
+      {
+        "label": "Instruments",
+        "value": "28 HPLC, 4 GC"
+      },
+      {
+        "label": "Stability chambers",
+        "value": "Zones II and IVb"
+      },
+      {
+        "label": "Batches released",
+        "value": "1,500+ / year"
+      }
+    ],
+    "equipment": [
+      "HPLC and GC with audit trails",
+      "Dissolution testers",
+      "Microbiology lab with Grade B area",
+      "LIMS"
+    ],
+    "certifiedBy": [
+      "WHO-GMP",
+      "ISO 9001:2015"
+    ],
+    "sample": true
+  },
+  {
+    "slug": "rnd-centre",
+    "name": "R&D centre",
+    "location": "Corporate office · Ahmedabad",
+    "summary": "Formulation development, analytical method validation and dossier preparation for new markets.",
+    "image": {
+      "src": "/images/facilities/rnd-centre.webp",
+      "alt": "Scientists working with lab equipment in a research laboratory",
+      "width": 1200,
+      "height": 800
+    },
+    "specs": [
+      {
+        "label": "Scientists",
+        "value": "45"
+      },
+      {
+        "label": "Dossiers filed",
+        "value": "600+"
+      },
+      {
+        "label": "New products / year",
+        "value": "12–15"
+      }
+    ],
+    "equipment": [
+      "Pilot-scale granulation and coating",
+      "Analytical development lab",
+      "Regulatory affairs team"
+    ],
+    "certifiedBy": [
+      "ISO 9001:2015"
+    ],
+    "sample": true
+  },
+  {
+    "slug": "warehouse",
+    "name": "Warehouse and dispatch",
+    "location": "Plant 2 · Baddi, Himachal Pradesh",
+    "summary": "Temperature-mapped warehouse with WMS, separate quarantine areas and container stuffing bays.",
+    "image": {
+      "src": "/images/facilities/warehouse.webp",
+      "alt": "Warehouse with tall racks and a forklift",
+      "width": 1200,
+      "height": 800
+    },
+    "specs": [
+      {
+        "label": "Area",
+        "value": "35,000 sq ft"
+      },
+      {
+        "label": "Pallet positions",
+        "value": "4,200"
+      },
+      {
+        "label": "Storage",
+        "value": "15–25°C and 2–8°C"
+      }
+    ],
+    "equipment": [
+      "Warehouse management system",
+      "Cold room for 2–8°C products",
+      "Container loading bays"
+    ],
+    "certifiedBy": [
+      "WHO-GMP",
+      "ISO 14001:2015"
+    ],
+    "sample": true
+  }
+]

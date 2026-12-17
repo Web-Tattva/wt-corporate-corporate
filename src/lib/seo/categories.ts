@@ -2,8 +2,8 @@
  * Business category -> schema.org type used in the LocalBusiness JSON-LD.
  *
  * `business.category` in content/site.json must be one of these keys.
- * Every value is a schema.org LocalBusiness subtype (or an array that includes
- * LocalBusiness), so Google treats the page as a local business.
+ * Most values are schema.org LocalBusiness subtypes. The corporate/industrial group maps to
+ * "Corporation" (an Organization): plants and head offices are not walk-in shops.
  * To override for one site, set `business.schemaType` in site.json.
  * Reference: https://schema.org/LocalBusiness ("More specific Types").
  */
@@ -85,6 +85,16 @@ export const CATEGORY_SCHEMA_TYPES = {
 
   // Other local services
   laundry: "DryCleaningOrLaundry",
+
+  // Corporate, industrial and B2B (organisation types, not local shops)
+  manufacturer: "Corporation",
+  "industrial-supplier": "Corporation",
+  "b2b-supplier": "Corporation",
+  logistics: "Corporation",
+  "software-company": "Corporation",
+  "energy-company": "Corporation",
+  "construction-company": "GeneralContractor",
+  warehousing: "Corporation",
 } as const satisfies Record<string, string | readonly string[]>;
 
 export type BusinessCategory = keyof typeof CATEGORY_SCHEMA_TYPES;

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Medilink Distributors",
+    "sector": "Distributors",
+    "icon": "truck",
+    "country": "Kenya",
+    "sample": true
+  },
+  {
+    "name": "Sahara Health Imports",
+    "sector": "Distributors",
+    "icon": "globe",
+    "country": "Nigeria",
+    "sample": true
+  },
+  {
+    "name": "Mekong Pharma Trading",
+    "sector": "Distributors",
+    "icon": "ship",
+    "country": "Vietnam",
+    "sample": true
+  },
+  {
+    "name": "CarePlus Hospitals",
+    "sector": "Hospitals",
+    "icon": "hospital",
+    "country": "India",
+    "sample": true
+  },
+  {
+    "name": "Nirmal Health Network",
+    "sector": "Hospitals",
+    "icon": "stethoscope",
+    "country": "India",
+    "sample": true
+  },
+  {
+    "name": "State Medical Corporation",
+    "sector": "Government",
+    "icon": "landmark",
+    "country": "India",
+    "sample": true
+  },
+  {
+    "name": "Andes Salud",
+    "sector": "Distributors",
+    "icon": "mountain",
+    "country": "Peru",
+    "sample": true
+  },
+  {
+    "name": "Wellnest Pharmacy",
+    "sector": "Retail",
+    "icon": "store",
+    "country": "UAE",
+    "sample": true
+  },
+  {
+    "name": "Arogya Brands",
+    "sector": "Private label",
+    "icon": "badge-check",
+    "country": "India",
+    "sample": true
+  },
+  {
+    "name": "Lanka MedSupplies",
+    "sector": "Distributors",
+    "icon": "waves",
+    "country": "Sri Lanka",
+    "sample": true
+  },
+  {
+    "name": "Relief Without Borders",
+    "sector": "NGOs",
+    "icon": "hand-heart",
+    "country": "International",
+    "sample": true
+  },
+  {
+    "name": "Silkway Pharm",
+    "sector": "Distributors",
+    "icon": "factory",
+    "country": "Uzbekistan",
+    "sample": true
+  }
+]

@@ -12,6 +12,7 @@ import { z } from "zod";
 
 import { ICON_NAMES } from "@/components/primitives/icon-names";
 import { BUSINESS_CATEGORIES } from "@/lib/seo/categories";
+import { COLOR_PRESET_NAMES } from "@/theme/presets";
 
 /* -------------------------------------------------------------------------- */
 /* Building blocks                                                            */
@@ -121,7 +122,6 @@ const uiSchema = z.strictObject({
   getDirections: text,
   learnMore: text,
   viewAll: text,
-  backToServices: text,
   sampleBadge: text,
   externalLinkSuffix: text,
   contactInfo: z.strictObject({
@@ -180,16 +180,36 @@ const uiSchema = z.strictObject({
       required: text,
       invalidEmail: text,
       invalidPhone: text,
+      invalidUrl: text,
       tooShort: text,
       tooLong: text,
       consent: text,
+      selectOne: text,
+      fileRequired: text,
+      /** {size} = max size in MB. */
+      fileTooLarge: text,
+      /** {types} = accepted extensions. */
+      fileType: text,
+      /** {count} = max number of files. */
+      tooManyFiles: text,
     }),
+  }),
+  /** File picker (RFQ drawings, CV upload). UI only: files never leave the browser in the demo. */
+  upload: z.strictObject({
+    /** {types} {size} */
+    hint: text,
+    choose: text,
+    drop: text,
+    remove: text,
+    /** Shown under the list: files are not uploaded in demo mode. */
+    demoNote: text,
   }),
   footer: z.strictObject({
     contact: text,
     legal: text,
     followUs: text,
     gstin: text,
+    cin: text,
   }),
   legal: z.strictObject({
     lastUpdated: text,
@@ -200,11 +220,192 @@ const uiSchema = z.strictObject({
     message: text,
     cta: text,
   }),
+  products: z.strictObject({
+    /** Label of the category chip row (aria-label). */
+    categoriesLabel: text,
+    /** {count} */
+    productCount: text,
+    viewProduct: text,
+    specsTitle: text,
+    specsCaption: text,
+    applicationsTitle: text,
+    packagingTitle: text,
+    highlightsTitle: text,
+    brochureTitle: text,
+    requestQuote: text,
+    enquireWhatsApp: text,
+    relatedTitle: text,
+    backToProducts: text,
+    industriesTitle: text,
+    price: text,
+    moq: text,
+    priceNote: text,
+  }),
+  documents: z.strictObject({
+    download: text,
+    /** {count} */
+    pages: text,
+    pdf: text,
+  }),
+  presence: z.strictObject({
+    mapLabel: text,
+    legend: z.strictObject({
+      hq: text,
+      plant: text,
+      office: text,
+      market: text,
+    }),
+    /** {count} */
+    countries: text,
+  }),
+  facilities: z.strictObject({
+    certifiedBy: text,
+    equipment: text,
+  }),
+  certifications: z.strictObject({
+    issuer: text,
+    scope: text,
+    validUntil: text,
+    viewCertificate: text,
+  }),
+  careers: z.strictObject({
+    department: text,
+    location: text,
+    type: text,
+    experience: text,
+    posted: text,
+    responsibilities: text,
+    requirements: text,
+    details: text,
+    apply: text,
+    noOpenings: text,
+  }),
+  rfq: z.strictObject({
+    steps: z.array(text).length(3),
+    /** {current} {total} */
+    stepOf: text,
+    next: text,
+    back: text,
+    labels: z.strictObject({
+      organisation: text,
+      designation: text,
+      country: text,
+      products: text,
+      quantity: text,
+      destination: text,
+      timeline: text,
+      requirements: text,
+      attachments: text,
+    }),
+    placeholders: z.strictObject({
+      organisation: z.string(),
+      quantity: z.string(),
+      destination: z.string(),
+      requirements: z.string(),
+    }),
+    selectCountry: text,
+    selectTimeline: text,
+    countries: z.array(text).min(1),
+    timelines: z.array(text).min(1),
+    submit: text,
+    submitting: text,
+    successTitle: text,
+    /** {reference} {name} */
+    successMessage: text,
+    referenceLabel: text,
+    startOver: text,
+  }),
+  application: z.strictObject({
+    labels: z.strictObject({
+      role: text,
+      experience: text,
+      linkedin: text,
+      note: text,
+      resume: text,
+    }),
+    placeholders: z.strictObject({
+      experience: z.string(),
+      linkedin: z.string(),
+      note: z.string(),
+    }),
+    selectRole: text,
+    /** Role option for candidates with no matching opening. */
+    generalRole: text,
+    submit: text,
+    submitting: text,
+    successTitle: text,
+    /** {reference} {name} */
+    successMessage: text,
+  }),
+});
+
+/* Section keys. Each page lists the sections it renders, in order, in site.json
+ * (pages.<page>.sections). Shared sections can appear on any page; page sections only
+ * on their own page. See src/components/sections/registry.tsx. */
+export const SHARED_SECTION_KEYS = [
+  "trustBadges",
+  "certifications",
+  "clients",
+  "products",
+  "categories",
+  "industries",
+  "stats",
+  "presence",
+  "facilities",
+  "process",
+  "documents",
+  "reviews",
+  "faq",
+  "team",
+  "cta",
+] as const;
+export type SharedSectionKey = (typeof SHARED_SECTION_KEYS)[number];
+
+export const PAGE_SECTION_KEYS = {
+  home: ["hero"],
+  about: ["story", "timeline", "values"],
+  products: ["productIndex"],
+  productDetail: ["detail", "related"],
+  industries: ["industryList"],
+  infrastructure: ["facilityList"],
+  quality: ["qualityPolicy", "certificationGrid"],
+  clients: ["clientWall"],
+  careers: ["perks", "openings", "apply"],
+  rfq: ["rfqForm"],
+  contact: ["contactMain", "offices", "map"],
+} as const satisfies Record<string, readonly string[]>;
+export type PageSectionsKey = keyof typeof PAGE_SECTION_KEYS;
+export type SectionKeyFor<P extends PageSectionsKey> =
+  | SharedSectionKey
+  | (typeof PAGE_SECTION_KEYS)[P][number];
+
+/** Ordered, unique list of section keys allowed on page P. */
+function sectionsFor<P extends PageSectionsKey>(page: P) {
+  const allowed = [...SHARED_SECTION_KEYS, ...PAGE_SECTION_KEYS[page]] as unknown as [
+    SectionKeyFor<P>,
+    ...SectionKeyFor<P>[],
+  ];
+  return z
+    .array(z.enum(allowed))
+    .min(1)
+    .refine((keys) => new Set(keys).size === keys.length, "Each section may appear only once per page");
+}
+
+const iconItemSchema = z.strictObject({ icon: iconName, title: text, description: text });
+
+/** A titled block of copy with paragraphs, an optional image and ticked points. */
+const featureBlockSchema = z.strictObject({
+  eyebrow: text.optional(),
+  title: text,
+  paragraphs: z.array(text).min(1),
+  points: z.array(text).max(8).optional(),
+  image: imageSchema.optional(),
 });
 
 const pagesSchema = z.strictObject({
   home: z.strictObject({
     seo: pageSeoSchema,
+    sections: sectionsFor("home"),
     hero: z.strictObject({
       eyebrow: text.optional(),
       title: text,
@@ -212,59 +413,103 @@ const pagesSchema = z.strictObject({
       primaryCta: linkSchema,
       secondaryCta: linkSchema.optional(),
       highlights: z.array(text).max(4),
+      /** Photo beside the headline (the LCP image: keep it a small WebP). */
       image: imageSchema.optional(),
-    }),
-    services: sectionCopySchema,
-    stats: sectionCopySchema,
-    testimonials: sectionCopySchema,
-    video: sectionCopySchema,
-    faq: sectionCopySchema,
-    cta: z.strictObject({
-      title: text,
-      subtitle: text.optional(),
-      primary: linkSchema,
-      secondary: linkSchema.optional(),
+      /** Small credential card over the photo, e.g. "WHO-GMP certified plant". */
+      badge: z.strictObject({ title: text, detail: text.optional() }).optional(),
     }),
   }),
   about: z.strictObject({
     seo: pageSeoSchema,
     header: pageHeaderSchema,
-    story: z.strictObject({
-      title: text,
-      paragraphs: z.array(text).min(1),
-      image: imageSchema.optional(),
-    }),
-    values: sectionCopySchema.extend({
-      items: z
-        .array(z.strictObject({ icon: iconName, title: text, description: text }))
-        .max(6),
-    }),
-    team: sectionCopySchema,
-    stats: sectionCopySchema,
+    sections: sectionsFor("about"),
+    story: featureBlockSchema,
+    timeline: sectionCopySchema,
+    values: sectionCopySchema.extend({ items: z.array(iconItemSchema).max(6) }),
   }),
-  services: z.strictObject({
+  products: z.strictObject({
     seo: pageSeoSchema,
     header: pageHeaderSchema,
+    sections: sectionsFor("products"),
     detail: z.strictObject({
-      featuresTitle: text,
+      sections: sectionsFor("productDetail"),
+      /** Small note under the spec table, e.g. "Specifications are indicative...". */
+      specsNote: text.optional(),
       ctaTitle: text,
       ctaSubtitle: text.optional(),
     }),
   }),
-  gallery: z.strictObject({
+  industries: z.strictObject({
     seo: pageSeoSchema,
     header: pageHeaderSchema,
+    sections: sectionsFor("industries"),
   }),
-  faq: z.strictObject({
+  infrastructure: z.strictObject({
     seo: pageSeoSchema,
     header: pageHeaderSchema,
+    sections: sectionsFor("infrastructure"),
+  }),
+  quality: z.strictObject({
+    seo: pageSeoSchema,
+    header: pageHeaderSchema,
+    sections: sectionsFor("quality"),
+    policy: featureBlockSchema,
+    certificationGrid: sectionCopySchema,
+  }),
+  clients: z.strictObject({
+    seo: pageSeoSchema,
+    header: pageHeaderSchema,
+    sections: sectionsFor("clients"),
+    clientWall: sectionCopySchema,
+  }),
+  careers: z.strictObject({
+    seo: pageSeoSchema,
+    header: pageHeaderSchema,
+    sections: sectionsFor("careers"),
+    perks: sectionCopySchema.extend({ items: z.array(iconItemSchema).max(8), image: imageSchema.optional() }),
+    openings: sectionCopySchema,
+    apply: sectionCopySchema,
+  }),
+  rfq: z.strictObject({
+    seo: pageSeoSchema,
+    header: pageHeaderSchema,
+    sections: sectionsFor("rfq"),
+    form: sectionCopySchema,
+    asideTitle: text,
+    asidePoints: z.array(text).max(6),
   }),
   contact: z.strictObject({
     seo: pageSeoSchema,
     header: pageHeaderSchema,
+    sections: sectionsFor("contact"),
     form: sectionCopySchema,
     info: sectionCopySchema,
+    offices: sectionCopySchema,
     map: sectionCopySchema,
+  }),
+});
+
+/** Copy for shared sections, used on every page that lists them. */
+const blocksSchema = z.strictObject({
+  trustBadges: sectionCopySchema,
+  certifications: sectionCopySchema,
+  clients: sectionCopySchema,
+  products: sectionCopySchema,
+  categories: sectionCopySchema,
+  industries: sectionCopySchema,
+  stats: sectionCopySchema,
+  presence: sectionCopySchema,
+  facilities: sectionCopySchema,
+  process: sectionCopySchema,
+  documents: sectionCopySchema,
+  reviews: sectionCopySchema,
+  faq: sectionCopySchema,
+  team: sectionCopySchema,
+  cta: z.strictObject({
+    title: text,
+    subtitle: text.optional(),
+    primary: linkSchema,
+    secondary: linkSchema.optional(),
   }),
 });
 
@@ -281,7 +526,7 @@ export const siteSchema = z.strictObject({
     tagline: text,
     description: text.max(500),
     category: z.enum(BUSINESS_CATEGORIES),
-    /** Optional schema.org type override, e.g. "Dentist". Wins over the category mapping. */
+    /** Optional schema.org type override, e.g. "Corporation". Wins over the category mapping. */
     schemaType: text.optional(),
     foundedYear: z.number().int().min(1800).max(2100).optional(),
     /** schema.org priceRange, e.g. "₹₹" */
@@ -303,7 +548,7 @@ export const siteSchema = z.strictObject({
       lng: z.number().min(-180).max(180),
     }),
     hours: z.array(hoursSchema),
-    /** Optional free text under the hours, e.g. "Open on public holidays by appointment". */
+    /** Optional free text under the hours. */
     hoursNote: text.optional(),
   }),
   social: z.array(
@@ -315,7 +560,6 @@ export const siteSchema = z.strictObject({
   ),
   youtube: z.strictObject({
     channelUrl: z.url({ protocol: /^https$/ }).optional(),
-    /** 11-character YouTube video id shown on the home page. Omit to hide the video section. */
     featuredVideoId: z
       .string()
       .regex(/^[\w-]{11}$/, "11-character YouTube video id")
@@ -357,6 +601,8 @@ export const siteSchema = z.strictObject({
     /** City/state whose courts have jurisdiction, used in the terms page. */
     jurisdiction: text,
     gstin: text.optional(),
+    /** Corporate Identity Number (companies registered in India), shown in the footer. */
+    cin: text.optional(),
     grievanceOfficer: z
       .strictObject({
         name: text,
@@ -365,15 +611,24 @@ export const siteSchema = z.strictObject({
       .optional(),
   }),
   features: z.strictObject({
-    /** Lite mode: disables smooth scroll and reveal animations (for low-end/fast sites). */
+    /** Lite mode: disables smooth scroll, reveal animations, count-up and map pulses. */
     lite: z.boolean(),
     smoothScroll: z.boolean(),
     whatsappButton: z.boolean(),
-    mobileCallBar: z.boolean(),
     themeToggle: z.boolean(),
+    /** Slim band-coloured bar above the header (desktop): message, hours, phone, email. */
+    topBar: z.boolean(),
   }),
   theme: z.strictObject({
     defaultMode: z.enum(["light", "dark", "system"]),
+    /** Colour preset from src/theme/tokens.ts COLOR_PRESETS (navy | emerald | steel). Font pairing: src/theme/fonts.ts. */
+    colorPreset: z.enum(COLOR_PRESET_NAMES),
+  }),
+  topBar: z.strictObject({
+    /** Short line on the left, e.g. "WHO-GMP certified manufacturer since 1998". */
+    message: text,
+    /** Office hours summary, e.g. "Mon–Sat 9:30–18:00". */
+    hours: text,
   }),
   demoBadge: z.strictObject({
     enabled: z.boolean(),
@@ -382,20 +637,33 @@ export const siteSchema = z.strictObject({
   }),
   forms: z.strictObject({
     /**
-     * Optional HTTPS endpoint that receives contact form JSON via POST
-     * (e.g. a form service). Empty = stub mode: nothing is sent.
+     * Optional HTTPS endpoint that receives form JSON via POST (contact, rfq, application).
+     * Empty = mock mode: nothing is sent. Attached files are never uploaded: only their
+     * names and sizes are included (a backend must add real uploads).
      */
     endpoint: z.union([z.literal(""), z.url({ protocol: /^https$/ })]),
+    /** File picker limits for RFQ attachments and CVs. */
+    upload: z.strictObject({
+      /** Extensions incl. the dot, e.g. [".pdf", ".dwg"]. */
+      rfqTypes: z.array(z.string().regex(/^\.[a-z0-9]+$/)).min(1),
+      resumeTypes: z.array(z.string().regex(/^\.[a-z0-9]+$/)).min(1),
+      maxSizeMb: z.number().positive().max(50),
+      maxFiles: z.number().int().min(1).max(10),
+    }),
   }),
+  blocks: blocksSchema,
   pages: pagesSchema,
   ui: uiSchema,
 });
 
 export type Site = z.infer<typeof siteSchema>;
+export type Blocks = Site["blocks"];
 export type UiStrings = Site["ui"];
 export type Link = z.infer<typeof linkSchema>;
 export type ImageData = z.infer<typeof imageSchema>;
 export type SectionCopy = z.infer<typeof sectionCopySchema>;
+export type FeatureBlock = z.infer<typeof featureBlockSchema>;
+export type IconItem = z.infer<typeof iconItemSchema>;
 export type Day = z.infer<typeof daySchema>;
 export type SocialPlatform = (typeof SOCIAL_PLATFORMS)[number];
 
@@ -406,18 +674,85 @@ export type SocialPlatform = (typeof SOCIAL_PLATFORMS)[number];
 /** `sample: true` marks placeholder content that must be replaced before a site goes live. */
 const sample = z.boolean();
 
-export const serviceSchema = z.strictObject({
-  slug,
+const geoSchema = z.strictObject({
+  lat: z.number().min(-90).max(90),
+  lng: z.number().min(-180).max(180),
+});
+
+/** A downloadable file in /public (brochure, certificate, company profile). */
+export const documentSchema = z.strictObject({
   title: text,
-  summary: text.max(200),
-  description: z.array(text).min(1),
+  /** /public path, e.g. /downloads/company-profile.pdf */
+  file: text.regex(/^\/(?!\/)\S+\.(pdf|docx?|xlsx?|zip)$/, "A /public path ending in .pdf, .doc(x), .xls(x) or .zip"),
+  /** Display size, e.g. "1.2 MB". */
+  size: text,
+  pages: z.number().int().positive().optional(),
+  description: text.optional(),
+  icon: iconName.optional(),
+});
+
+const specRowSchema = z.strictObject({ label: text, value: text });
+
+export const productCategorySchema = z.strictObject({
+  slug,
+  name: text,
+  summary: text.max(240),
   icon: iconName,
-  image: imageSchema.optional(),
-  features: z.array(text),
-  /** Display string, e.g. "From ₹999". Omit to hide. */
+});
+
+export const productSchema = z.strictObject({
+  slug,
+  name: text,
+  /** Slug in data/product-categories.json. */
+  category: slug,
+  /** Short line under the name, e.g. composition or model number. */
+  subtitle: text.optional(),
+  summary: text.max(240),
+  description: z.array(text).min(1),
+  image: imageSchema,
+  /** Spec table rows (label / value). */
+  specs: z.array(specRowSchema).min(1),
+  /** Uses / applications. */
+  applications: z.array(text),
+  /** Pack sizes / packaging options. */
+  packaging: z.array(text),
+  highlights: z.array(text),
+  /** Indicative price line, e.g. "From ₹14 per strip of 10 (ex-works)". Omit to hide prices. */
   price: text.optional(),
+  /** Minimum order quantity, e.g. "50,000 strips". */
+  moq: text.optional(),
+  /** Product brochure / technical data sheet. */
+  brochure: documentSchema.optional(),
+  /** Slugs in data/industries.json. */
+  industries: z.array(slug),
   featured: z.boolean(),
   seo: pageSeoSchema.optional(),
+});
+
+export const industrySchema = z.strictObject({
+  slug,
+  name: text,
+  icon: iconName,
+  summary: text.max(280),
+  /** What the business supplies to this industry. */
+  offerings: z.array(text),
+  image: imageSchema.optional(),
+});
+
+export const facilitySchema = z.strictObject({
+  slug,
+  name: text,
+  /** e.g. "Plant 1 · Sanand, Gujarat" */
+  location: text,
+  summary: text.max(320),
+  image: imageSchema,
+  /** Key figures (area, capacity, lines...). */
+  specs: z.array(specRowSchema),
+  /** Equipment / capabilities. */
+  equipment: z.array(text),
+  /** Certification titles that cover this facility. */
+  certifiedBy: z.array(text),
+  sample,
 });
 
 export const teamMemberSchema = z.strictObject({
@@ -430,40 +765,163 @@ export const teamMemberSchema = z.strictObject({
 
 export const testimonialSchema = z.strictObject({
   name: text,
-  location: text.optional(),
+  /** Designation, e.g. "Head of Procurement". */
+  role: text.optional(),
+  /** Client organisation (may be generic, e.g. "Hospital chain, Kenya"). */
+  company: text.optional(),
   quote: text,
-  rating: z.number().int().min(1).max(5),
+  rating: z.number().int().min(1).max(5).optional(),
+  /** Optional link to a data/products.json slug (filters per product page). */
+  product: slug.optional(),
+  date: text.optional(),
   sample,
 });
 
 export const faqSchema = z.strictObject({
   question: text,
   answer: text,
+  /** Product slugs this question also appears on. */
+  products: z.array(slug).optional(),
 });
 
-export const galleryItemSchema = imageSchema.extend({
-  caption: text.optional(),
+export const trustBadgeSchema = z.strictObject({
+  icon: iconName,
+  title: text,
+  detail: text.optional(),
 });
 
+export const processStepSchema = z.strictObject({
+  icon: iconName,
+  title: text,
+  description: text,
+});
+
+/** A counter in the stats band: counts up from 0 to `value` when it scrolls into view. */
 export const statSchema = z.strictObject({
-  value: text,
+  value: z.number().nonnegative(),
+  decimals: z.number().int().min(0).max(2).optional(),
+  prefix: z.string().optional(),
+  suffix: z.string().optional(),
   label: text,
+  detail: text.optional(),
+  icon: iconName.optional(),
   sample,
 });
 
-export const servicesSchema = z.array(serviceSchema);
+/** Certification / approval / registration shown as a badge. */
+export const certificationSchema = z.strictObject({
+  icon: iconName,
+  /** e.g. "WHO-GMP" */
+  title: text,
+  issuer: text,
+  /** Registration / certificate number or year. */
+  detail: text.optional(),
+  /** What it covers, e.g. "Tablets, capsules and oral liquids, Plant 1". */
+  scope: text.optional(),
+  /** Display date, e.g. "Mar 2028". */
+  validUntil: text.optional(),
+  /** Certificate copy to download. */
+  certificate: documentSchema.optional(),
+  sample,
+});
+
+/** Client "logo" rendered as a neutral wordmark (icon + name), so no third-party logo files are needed. */
+export const clientSchema = z.strictObject({
+  name: text,
+  /** Sector, also used to group the clients page wall. */
+  sector: text,
+  icon: iconName,
+  /** Country / region line. */
+  country: text.optional(),
+  logo: imageSchema.optional(),
+  sample,
+});
+
+export const PRESENCE_KINDS = ["hq", "plant", "office", "market"] as const;
+export type PresenceKind = (typeof PRESENCE_KINDS)[number];
+
+/** A point on the global presence map. */
+export const locationSchema = z.strictObject({
+  name: text,
+  kind: z.enum(PRESENCE_KINDS),
+  /** Country / region line. */
+  region: text,
+  detail: text.optional(),
+  geo: geoSchema,
+  /** Where the name sits around the dot (default "right"). */
+  labelSide: z.enum(["top", "bottom", "left", "right"]).optional(),
+  /** Show the name on the map (desktop). Other points show as dots only. */
+  showLabel: z.boolean(),
+});
+
+export const timelineEntrySchema = z.strictObject({
+  year: text,
+  title: text,
+  text,
+});
+
+export const jobSchema = z.strictObject({
+  slug,
+  title: text,
+  department: text,
+  location: text,
+  type: text,
+  experience: text,
+  summary: text.max(280),
+  responsibilities: z.array(text).min(1),
+  requirements: z.array(text).min(1),
+  /** Display date, e.g. "Dec 2026". */
+  posted: text,
+  sample,
+});
+
+export const officeSchema = z.strictObject({
+  name: text,
+  /** e.g. "Corporate office", "Plant 1", "Export office". */
+  kind: text,
+  address: z.array(text).min(1),
+  phone: text.regex(/^\+?[\d\s\-()]{7,20}$/).optional(),
+  email: z.email().optional(),
+  hours: text.optional(),
+  geo: geoSchema.optional(),
+});
+
+export const productCategoriesSchema = z.array(productCategorySchema);
+export const productsSchema = z.array(productSchema);
+export const industriesSchema = z.array(industrySchema);
+export const facilitiesSchema = z.array(facilitySchema);
 export const teamSchema = z.array(teamMemberSchema);
 export const testimonialsSchema = z.array(testimonialSchema);
 export const faqsSchema = z.array(faqSchema);
-export const gallerySchema = z.array(galleryItemSchema);
 export const statsSchema = z.array(statSchema);
+export const trustBadgesSchema = z.array(trustBadgeSchema);
+export const processSchema = z.array(processStepSchema);
+export const certificationsSchema = z.array(certificationSchema);
+export const clientsSchema = z.array(clientSchema);
+export const locationsSchema = z.array(locationSchema);
+export const timelineSchema = z.array(timelineEntrySchema);
+export const jobsSchema = z.array(jobSchema);
+export const officesSchema = z.array(officeSchema);
+export const documentsSchema = z.array(documentSchema);
 
-export type Service = z.infer<typeof serviceSchema>;
+export type DocumentFile = z.infer<typeof documentSchema>;
+export type SpecRow = z.infer<typeof specRowSchema>;
+export type ProductCategory = z.infer<typeof productCategorySchema>;
+export type Product = z.infer<typeof productSchema>;
+export type Industry = z.infer<typeof industrySchema>;
+export type Facility = z.infer<typeof facilitySchema>;
 export type TeamMember = z.infer<typeof teamMemberSchema>;
 export type Testimonial = z.infer<typeof testimonialSchema>;
 export type Faq = z.infer<typeof faqSchema>;
-export type GalleryItem = z.infer<typeof galleryItemSchema>;
 export type Stat = z.infer<typeof statSchema>;
+export type TrustBadge = z.infer<typeof trustBadgeSchema>;
+export type ProcessStep = z.infer<typeof processStepSchema>;
+export type Certification = z.infer<typeof certificationSchema>;
+export type Client = z.infer<typeof clientSchema>;
+export type PresenceLocation = z.infer<typeof locationSchema>;
+export type TimelineEntry = z.infer<typeof timelineEntrySchema>;
+export type Job = z.infer<typeof jobSchema>;
+export type Office = z.infer<typeof officeSchema>;
 
 /* -------------------------------------------------------------------------- */
 /* content/legal.json                                                         */
@@ -530,5 +988,50 @@ export const contactFormSchema = z.object({
 export type ContactFormInput = z.input<typeof contactFormSchema>;
 export type ContactFormValues = z.output<typeof contactFormSchema>;
 
-export type FormKind = "contact";
-export type SubmitFormResult = { ok: true } | { ok: false; error: "invalid" | "network" };
+/** Metadata of a picked file. The file itself is not sent in the demo (UI only). */
+export const fileMetaSchema = z.object({
+  name: z.string().min(1).max(200),
+  size: z.number().int().nonnegative(),
+});
+export type FileMeta = z.infer<typeof fileMetaSchema>;
+
+export const rfqFormSchema = z.object({
+  products: z.array(z.string()).min(1, err("selectOne")),
+  quantity: z.string().trim().min(1, err("required")).max(200, err("tooLong")),
+  destination: z.string().trim().max(120, err("tooLong")),
+  timeline: z.string().min(1, err("required")),
+  requirements: z.string().trim().max(2000, err("tooLong")),
+  attachments: z.array(fileMetaSchema),
+  organisation: z.string().trim().min(1, err("required")).min(2, err("tooShort")).max(120, err("tooLong")),
+  name: contactFormSchema.shape.name,
+  designation: z.string().trim().max(80, err("tooLong")),
+  email: z.email(err("invalidEmail")).max(120, err("tooLong")),
+  phone: contactFormSchema.shape.phone,
+  country: z.string().min(1, err("required")),
+  consent: contactFormSchema.shape.consent,
+  company: z.string().max(0).optional(),
+});
+
+export type RfqFormInput = z.input<typeof rfqFormSchema>;
+export type RfqFormValues = z.output<typeof rfqFormSchema>;
+
+export const applicationFormSchema = z.object({
+  role: z.string().min(1, err("required")),
+  name: contactFormSchema.shape.name,
+  email: z.email(err("invalidEmail")).max(120, err("tooLong")),
+  phone: contactFormSchema.shape.phone,
+  experience: z.string().trim().min(1, err("required")).max(80, err("tooLong")),
+  linkedin: z.union([z.literal(""), z.url({ protocol: /^https$/, error: "invalidUrl" })]),
+  note: z.string().trim().max(1500, err("tooLong")),
+  resume: z.array(fileMetaSchema).min(1, err("fileRequired")).max(1, err("tooManyFiles")),
+  consent: contactFormSchema.shape.consent,
+  company: z.string().max(0).optional(),
+});
+
+export type ApplicationFormInput = z.input<typeof applicationFormSchema>;
+export type ApplicationFormValues = z.output<typeof applicationFormSchema>;
+
+export type FormKind = "contact" | "rfq" | "application";
+export type SubmitFormResult =
+  | { ok: true; reference: string }
+  | { ok: false; error: "invalid" | "network" };

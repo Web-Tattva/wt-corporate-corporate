@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "tablets",
+    "name": "Tablets",
+    "icon": "pill",
+    "summary": "Plain, film-coated, enteric-coated and sustained-release tablets in blister and strip packs."
+  },
+  {
+    "slug": "capsules",
+    "name": "Capsules",
+    "icon": "pill",
+    "summary": "Hard gelatin and HPMC capsules, including pellets for delayed-release products."
+  },
+  {
+    "slug": "oral-liquids",
+    "name": "Oral liquids",
+    "icon": "droplet",
+    "summary": "Syrups, suspensions and dry syrups in PET and amber glass bottles."
+  },
+  {
+    "slug": "injectables",
+    "name": "Injectables",
+    "icon": "syringe",
+    "summary": "Dry powder vials and liquid ampoules made in our sterile block."
+  },
+  {
+    "slug": "topicals",
+    "name": "Topicals",
+    "icon": "flask-conical",
+    "summary": "Gels, creams and ointments in lami tubes and aluminium tubes."
+  }
+]

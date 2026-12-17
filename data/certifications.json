@@ -1,0 +1,66 @@
+[
+  {
+    "icon": "shield-check",
+    "title": "WHO-GMP",
+    "issuer": "Gujarat FDCA, under CDSCO guidelines",
+    "detail": "Cert. no. GJ/WHO-GMP/XXXX",
+    "scope": "Tablets, capsules, oral liquids and injectables, Plant 1",
+    "validUntil": "Mar 2028",
+    "certificate": {
+      "title": "WHO-GMP certificate (sample)",
+      "file": "/downloads/who-gmp-certificate.pdf",
+      "size": "1 KB",
+      "pages": 1
+    },
+    "sample": true
+  },
+  {
+    "icon": "clipboard-check",
+    "title": "Revised Schedule M",
+    "issuer": "Drugs and Cosmetics Rules, Government of India",
+    "detail": "Compliant since 2025",
+    "scope": "All manufacturing blocks",
+    "sample": true
+  },
+  {
+    "icon": "award",
+    "title": "ISO 9001:2015",
+    "issuer": "Accredited certification body",
+    "detail": "Cert. no. QMS/XXXXX",
+    "scope": "Design, manufacture and supply of pharmaceutical formulations",
+    "validUntil": "Jun 2027",
+    "certificate": {
+      "title": "ISO 9001:2015 certificate (sample)",
+      "file": "/downloads/iso-9001-certificate.pdf",
+      "size": "1 KB",
+      "pages": 1
+    },
+    "sample": true
+  },
+  {
+    "icon": "leaf",
+    "title": "ISO 14001:2015",
+    "issuer": "Accredited certification body",
+    "detail": "Environmental management",
+    "scope": "Plant 1 and Plant 2",
+    "validUntil": "Jun 2027",
+    "sample": true
+  },
+  {
+    "icon": "hard-hat",
+    "title": "ISO 45001:2018",
+    "issuer": "Accredited certification body",
+    "detail": "Occupational health and safety",
+    "scope": "Plant 1 and Plant 2",
+    "validUntil": "Sep 2027",
+    "sample": true
+  },
+  {
+    "icon": "globe",
+    "title": "Export promotion council member",
+    "issuer": "Pharmaceuticals Export Promotion Council of India",
+    "detail": "RCMC no. XXXXX",
+    "scope": "Export of formulations",
+    "sample": true
+  }
+]

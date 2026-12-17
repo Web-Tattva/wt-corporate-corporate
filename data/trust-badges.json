@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "shield-check",
+    "title": "WHO-GMP plants",
+    "detail": "Audited every year"
+  },
+  {
+    "icon": "file-text",
+    "title": "Ready dossiers",
+    "detail": "CTD and ACTD formats"
+  },
+  {
+    "icon": "clock",
+    "title": "Quote in 2 days",
+    "detail": "Dedicated export desk"
+  },
+  {
+    "icon": "truck",
+    "title": "On-time dispatch",
+    "detail": "97% in 2025"
+  }
+]

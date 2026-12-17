@@ -1,4 +1,4 @@
-import type { Day, Faq, Service, Site } from "@/lib/schema";
+import type { Day, Faq, Site } from "@/lib/schema";
 import { absoluteUrl } from "@/lib/site-utils";
 
 import { CATEGORY_SCHEMA_TYPES } from "./categories";
@@ -24,10 +24,32 @@ export function businessSchemaType(site: Site): string | readonly string[] {
   return site.business.schemaType ?? CATEGORY_SCHEMA_TYPES[site.business.category];
 }
 
-/** LocalBusiness (subtype from category) for the whole site. Rendered once in the root layout. */
+/** Organisation types (corporate/industrial categories) take no geo, hours or price range. */
+const ORGANIZATION_TYPES = new Set(["Corporation", "Organization"]);
+
+/**
+ * Business JSON-LD for the whole site, rendered once in the root layout: a LocalBusiness
+ * subtype, or (for corporate/industrial categories) a Corporation without local-shop fields.
+ */
 export function localBusinessJsonLd(site: Site, imageUrl: string): JsonLdObject {
   const { business, contact } = site;
   const a = contact.address;
+  const type = businessSchemaType(site);
+  const isOrganization = typeof type === "string" && ORGANIZATION_TYPES.has(type);
+  const local = isOrganization
+    ? {}
+    : {
+        ...(business.priceRange ? { priceRange: business.priceRange } : {}),
+        geo: { "@type": "GeoCoordinates", latitude: contact.geo.lat, longitude: contact.geo.lng },
+        hasMap: `https://www.google.com/maps?q=${contact.geo.lat},${contact.geo.lng}`,
+        areaServed: { "@type": "City", name: a.city },
+        openingHoursSpecification: contact.hours.map((h) => ({
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: h.days.map((d) => `https://schema.org/${SCHEMA_DAYS[d]}`),
+          opens: h.opens,
+          closes: h.closes,
+        })),
+      };
   return {
     "@context": "https://schema.org",
     "@type": businessSchemaType(site),
@@ -41,7 +63,6 @@ export function localBusinessJsonLd(site: Site, imageUrl: string): JsonLdObject 
     ...(business.logo ? { logo: new URL(business.logo.src, `${site.url}/`).toString() } : {}),
     telephone: contact.phone.replace(/[^\d+]/g, ""),
     email: contact.email,
-    ...(business.priceRange ? { priceRange: business.priceRange } : {}),
     ...(business.foundedYear ? { foundingDate: String(business.foundedYear) } : {}),
     address: {
       "@type": "PostalAddress",
@@ -51,19 +72,7 @@ export function localBusinessJsonLd(site: Site, imageUrl: string): JsonLdObject 
       postalCode: a.postalCode,
       addressCountry: a.countryCode,
     },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: contact.geo.lat,
-      longitude: contact.geo.lng,
-    },
-    hasMap: `https://www.google.com/maps?q=${contact.geo.lat},${contact.geo.lng}`,
-    areaServed: { "@type": "City", name: a.city },
-    openingHoursSpecification: contact.hours.map((h) => ({
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: h.days.map((d) => `https://schema.org/${SCHEMA_DAYS[d]}`),
-      opens: h.opens,
-      closes: h.closes,
-    })),
+    ...local,
     sameAs: site.social.map((s) => s.url),
   };
 }
@@ -90,18 +99,6 @@ export function breadcrumbJsonLd(site: Site, items: { name: string; path: string
       name: item.name,
       item: absoluteUrl(site, item.path),
     })),
-  };
-}
-
-export function serviceJsonLd(site: Site, service: Service): JsonLdObject {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    name: service.title,
-    description: service.summary,
-    url: absoluteUrl(site, `/services/${service.slug}`),
-    provider: { "@id": businessId(site) },
-    areaServed: { "@type": "City", name: site.contact.address.city },
   };
 }
 

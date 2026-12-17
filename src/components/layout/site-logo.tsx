@@ -12,7 +12,17 @@ type SiteLogoProps = {
   preload?: boolean;
 };
 
-/** Logo image if site.json has one, otherwise the business name as text. */
+/** First letters of the first two words that start with a letter: "Desai Kapadia & Associates" -> "DK". */
+function monogram(name: string): string {
+  return name
+    .split(/\s+/)
+    .filter((word) => /^\p{L}/u.test(word))
+    .slice(0, 2)
+    .map((word) => word[0]!.toUpperCase())
+    .join("");
+}
+
+/** Logo image if site.json has one, otherwise a monogram square + the business name as text. */
 export function SiteLogo({ site, homeLabel, className, preload = false }: SiteLogoProps) {
   const { logo, name } = site.business;
   return (
@@ -24,7 +34,15 @@ export function SiteLogo({ site, homeLabel, className, preload = false }: SiteLo
       {logo ? (
         <Image image={logo} noPlaceholder preload={preload} className="h-9 w-auto" sizes="160px" />
       ) : (
-        <span>{name}</span>
+        <>
+          <span
+            aria-hidden="true"
+            className="flex size-9 shrink-0 items-center justify-center rounded-md bg-primary text-sm font-bold text-primary-foreground"
+          >
+            {monogram(name)}
+          </span>
+          <span className="leading-tight">{name}</span>
+        </>
       )}
     </Link>
   );

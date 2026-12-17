@@ -1,0 +1,183 @@
+[
+  {
+    "name": "Ahmedabad",
+    "kind": "hq",
+    "region": "India",
+    "detail": "Corporate office and R&D centre",
+    "geo": {
+      "lat": 23.02,
+      "lng": 72.57
+    },
+    "labelSide": "left",
+    "showLabel": true
+  },
+  {
+    "name": "Changodar",
+    "kind": "plant",
+    "region": "Gujarat, India",
+    "detail": "Plant 1: oral solids, liquids, injectables",
+    "geo": {
+      "lat": 22.93,
+      "lng": 72.44
+    },
+    "showLabel": false
+  },
+  {
+    "name": "Baddi",
+    "kind": "plant",
+    "region": "Himachal Pradesh, India",
+    "detail": "Plant 2 and central warehouse",
+    "geo": {
+      "lat": 30.96,
+      "lng": 76.79
+    },
+    "labelSide": "top",
+    "showLabel": true
+  },
+  {
+    "name": "Mumbai",
+    "kind": "office",
+    "region": "India",
+    "detail": "Export and logistics office",
+    "geo": {
+      "lat": 19.08,
+      "lng": 72.88
+    },
+    "showLabel": false
+  },
+  {
+    "name": "Nairobi",
+    "kind": "office",
+    "region": "Kenya",
+    "detail": "East Africa liaison office",
+    "geo": {
+      "lat": -1.29,
+      "lng": 36.82
+    },
+    "showLabel": true
+  },
+  {
+    "name": "Lagos",
+    "kind": "market",
+    "region": "Nigeria",
+    "geo": {
+      "lat": 6.52,
+      "lng": 3.38
+    },
+    "labelSide": "left",
+    "showLabel": true
+  },
+  {
+    "name": "Accra",
+    "kind": "market",
+    "region": "Ghana",
+    "geo": {
+      "lat": 5.6,
+      "lng": -0.19
+    },
+    "showLabel": false
+  },
+  {
+    "name": "Dar es Salaam",
+    "kind": "market",
+    "region": "Tanzania",
+    "geo": {
+      "lat": -6.79,
+      "lng": 39.21
+    },
+    "showLabel": false
+  },
+  {
+    "name": "Kampala",
+    "kind": "market",
+    "region": "Uganda",
+    "geo": {
+      "lat": 0.35,
+      "lng": 32.58
+    },
+    "showLabel": false
+  },
+  {
+    "name": "Dubai",
+    "kind": "market",
+    "region": "UAE",
+    "geo": {
+      "lat": 25.2,
+      "lng": 55.27
+    },
+    "labelSide": "top",
+    "showLabel": true
+  },
+  {
+    "name": "Tashkent",
+    "kind": "market",
+    "region": "Uzbekistan",
+    "geo": {
+      "lat": 41.3,
+      "lng": 69.24
+    },
+    "labelSide": "top",
+    "showLabel": true
+  },
+  {
+    "name": "Colombo",
+    "kind": "market",
+    "region": "Sri Lanka",
+    "geo": {
+      "lat": 6.93,
+      "lng": 79.86
+    },
+    "showLabel": false
+  },
+  {
+    "name": "Yangon",
+    "kind": "market",
+    "region": "Myanmar",
+    "geo": {
+      "lat": 16.87,
+      "lng": 96.2
+    },
+    "showLabel": false
+  },
+  {
+    "name": "Ho Chi Minh City",
+    "kind": "market",
+    "region": "Vietnam",
+    "geo": {
+      "lat": 10.82,
+      "lng": 106.63
+    },
+    "labelSide": "bottom",
+    "showLabel": true
+  },
+  {
+    "name": "Manila",
+    "kind": "market",
+    "region": "Philippines",
+    "geo": {
+      "lat": 14.6,
+      "lng": 120.98
+    },
+    "showLabel": true
+  },
+  {
+    "name": "Lima",
+    "kind": "market",
+    "region": "Peru",
+    "geo": {
+      "lat": -12.05,
+      "lng": -77.04
+    },
+    "showLabel": true
+  },
+  {
+    "name": "Guatemala City",
+    "kind": "market",
+    "region": "Guatemala",
+    "geo": {
+      "lat": 14.63,
+      "lng": -90.51
+    },
+    "showLabel": false
+  }
+]

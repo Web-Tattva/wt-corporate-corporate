@@ -1,5 +1,38 @@
 [
-  { "name": "Asha Patil", "role": "Founder", "bio": "Started the business in 2015 and still leads every new project.", "sample": true },
-  { "name": "Rahul Deshmukh", "role": "Operations lead", "bio": "Makes sure every visit happens on time and to standard.", "sample": true },
-  { "name": "Neha Kulkarni", "role": "Customer care", "bio": "Your first point of contact for bookings and questions.", "sample": true }
+  {
+    "name": "Rajendra Vyas",
+    "role": "Founder and Managing Director",
+    "bio": "Pharmacist with 35 years in formulation manufacturing; founded Vedanshi in 1998.",
+    "sample": true
+  },
+  {
+    "name": "Dr. Meera Iyer",
+    "role": "Director, Quality",
+    "bio": "Leads QA and QC across both plants; 25 years in regulated-market quality.",
+    "sample": true
+  },
+  {
+    "name": "Kunal Shah",
+    "role": "Director, International Business",
+    "bio": "Built the export business from 3 to 32 countries.",
+    "sample": true
+  },
+  {
+    "name": "Dr. Arvind Rao",
+    "role": "Head of R&D",
+    "bio": "Formulation scientist with 600+ dossiers filed.",
+    "sample": true
+  },
+  {
+    "name": "Priya Desai",
+    "role": "Chief Financial Officer",
+    "bio": "Chartered accountant; leads finance, legal and investor relations.",
+    "sample": true
+  },
+  {
+    "name": "Sandeep Thakur",
+    "role": "Plant Head, Baddi",
+    "bio": "Runs Plant 2 and the central warehouse.",
+    "sample": true
+  }
 ]

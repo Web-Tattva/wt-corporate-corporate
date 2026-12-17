@@ -1,7 +1,33 @@
 [
-  { "question": "Which areas do you serve?", "answer": "We serve all of Pune and nearby areas. Message us your location and we will confirm availability." },
-  { "question": "How do I book?", "answer": "Call us, send a WhatsApp message or use the contact form. We will confirm a time slot that suits you." },
-  { "question": "How much does it cost?", "answer": "Prices depend on the service. You always get a clear quote before any work starts, with no hidden charges." },
-  { "question": "Which payment methods do you accept?", "answer": "We accept UPI, cards, bank transfer and cash." },
-  { "question": "Can I reschedule?", "answer": "Yes. Let us know at least a few hours in advance and we will find a new slot." }
+  {
+    "question": "Do you offer third-party (contract) manufacturing?",
+    "answer": "Yes. We manufacture for brand owners under their brand name, with artwork support and minimum orders that suit a launch. Share your product list in the request-a-quote form."
+  },
+  {
+    "question": "Which dossier formats can you provide?",
+    "answer": "We have CTD and ACTD dossiers for most of our portfolio, plus country-specific formats on request. Samples and working standards can be arranged for registration."
+  },
+  {
+    "question": "What is the usual lead time?",
+    "answer": "Repeat orders ship in 30 to 45 days from artwork approval. First orders with new artwork take 45 to 60 days. Tender quantities are scheduled with you."
+  },
+  {
+    "question": "Which Incoterms do you quote?",
+    "answer": "We quote ex-works Ahmedabad, FOB Nhava Sheva or Mundra, and CIF to your port. Payment terms are agreed per customer."
+  },
+  {
+    "question": "Can we audit your plant?",
+    "answer": "Yes. Customer audits are welcome with two weeks' notice. Write to the export desk to schedule a visit or a virtual audit.",
+    "products": [
+      "ceftriaxone-injection",
+      "ondansetron-injection"
+    ]
+  },
+  {
+    "question": "How do you test oral liquids for DEG and EG?",
+    "answer": "Every batch of propylene glycol, glycerin and sorbitol is tested for diethylene glycol and ethylene glycol on receipt, and every finished batch is tested again before release.",
+    "products": [
+      "cough-syrup"
+    ]
+  }
 ]

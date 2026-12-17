@@ -56,7 +56,10 @@ export function SectionHeading({
       )}
     >
       {eyebrow ? (
-        <p className="text-sm font-semibold tracking-wider text-highlight uppercase">{eyebrow}</p>
+        <p className="flex items-center gap-2.5 text-sm font-semibold tracking-wider text-highlight uppercase">
+          <span aria-hidden="true" className="h-0.5 w-6 rounded-full bg-current" />
+          {eyebrow}
+        </p>
       ) : null}
       <Heading level={level} id={id}>
         {title}

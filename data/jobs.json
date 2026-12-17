@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "qc-analyst-hplc",
+    "title": "QC Analyst (HPLC)",
+    "department": "Quality control",
+    "location": "Plant 1 · Changodar",
+    "type": "Full-time",
+    "experience": "2–5 years",
+    "summary": "Run assay, dissolution and related-substances tests on HPLC for finished products and stability samples.",
+    "responsibilities": [
+      "Analyse finished products and stability samples on HPLC",
+      "Maintain data integrity and instrument logbooks",
+      "Support method transfers from R&D"
+    ],
+    "requirements": [
+      "M.Sc. Chemistry or B.Pharm",
+      "Hands-on Empower or Chromeleon",
+      "Experience in a WHO-GMP plant"
+    ],
+    "posted": "Dec 2026",
+    "sample": true
+  },
+  {
+    "slug": "production-officer-osd",
+    "title": "Production Officer (Oral Solids)",
+    "department": "Production",
+    "location": "Plant 1 · Changodar",
+    "type": "Full-time, shifts",
+    "experience": "1–4 years",
+    "summary": "Supervise granulation, compression and coating in your shift and keep batch records right first time.",
+    "responsibilities": [
+      "Run shift operations on granulation and compression",
+      "Complete batch manufacturing records",
+      "Train operators on SOPs"
+    ],
+    "requirements": [
+      "B.Pharm or M.Pharm",
+      "Experience with RMG, FBD and compression",
+      "Willing to work in shifts"
+    ],
+    "posted": "Nov 2026",
+    "sample": true
+  },
+  {
+    "slug": "export-executive-africa",
+    "title": "Export Executive (Africa)",
+    "department": "International business",
+    "location": "Corporate office · Ahmedabad",
+    "type": "Full-time",
+    "experience": "3–6 years",
+    "summary": "Grow our distributor network in East and West Africa, from quotation to registration support.",
+    "responsibilities": [
+      "Handle enquiries and quotations from African distributors",
+      "Coordinate dossiers and samples with regulatory affairs",
+      "Travel to markets 4–6 times a year"
+    ],
+    "requirements": [
+      "B.Pharm with MBA (International Business) preferred",
+      "Pharma export experience in Africa",
+      "Strong written English; French is a plus"
+    ],
+    "posted": "Dec 2026",
+    "sample": true
+  },
+  {
+    "slug": "regulatory-affairs-associate",
+    "title": "Regulatory Affairs Associate",
+    "department": "Regulatory affairs",
+    "location": "Corporate office · Ahmedabad",
+    "type": "Full-time",
+    "experience": "2–4 years",
+    "summary": "Compile CTD and ACTD dossiers and answer regulator queries for new markets.",
+    "responsibilities": [
+      "Compile and review dossier modules",
+      "Track registration status by country",
+      "Respond to deficiency letters"
+    ],
+    "requirements": [
+      "M.Pharm",
+      "CTD dossier experience",
+      "Attention to detail"
+    ],
+    "posted": "Oct 2026",
+    "sample": true
+  }
+]
